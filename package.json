@@ -37,16 +37,16 @@
   "dependencies": {
     "govuk-markdown": "^0.8.0",
     "luxon": "^3.7.2",
-    "marked": "^18.1.1",
+    "marked": "^18.4.2",
     "marked-smartypants": "^1.1.12",
     "pluralize": "^8.0.0"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.7",
+    "@11ty/eleventy": "^3.1.8",
     "@x-govuk/eslint-config": "^0.0.3",
     "@x-govuk/govuk-eleventy-plugin": "^9.0.2",
     "np": "^12.1.1",
-    "prettier": "^3.9.10"
+    "prettier": "^3.10.3"
   },
   "peerDependencies": {
     "govuk-prototype-kit": ">=13.0.0"
