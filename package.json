@@ -35,7 +35,7 @@
     "test": "node --test && npx govuk-prototype-kit@latest validate-plugin"
   },
   "dependencies": {
-    "govuk-markdown": "^0.8.0",
+    "govuk-markdown": "^0.9.0",
     "luxon": "^3.7.2",
     "marked": "^18.4.2",
     "marked-smartypants": "^1.1.12",
